@@ -7,6 +7,12 @@ Select text, cells or a rectangular region in a document and add a comment to th
 ## Install
 
 ```bash
+opencode plugin add github:Eponeshnikov/opencode-document-comments
+```
+
+If GitHub shorthand asks for SSH credentials, use the public HTTPS URL instead.
+
+```bash
 opencode plugin add git+https://github.com/Eponeshnikov/opencode-document-comments.git
 ```
 

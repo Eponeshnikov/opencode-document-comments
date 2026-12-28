@@ -7,6 +7,12 @@
 ## Установка
 
 ```bash
+opencode plugin add github:Eponeshnikov/opencode-document-comments
+```
+
+Если GitHub запрашивает SSH-ключ, используйте публичный адрес HTTPS.
+
+```bash
 opencode plugin add git+https://github.com/Eponeshnikov/opencode-document-comments.git
 ```
 
