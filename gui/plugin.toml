@@ -1,0 +1,19 @@
+id = "document-comments"
+name = "Document Comments"
+version = "1.3.0"
+contract = "1.23"
+entry = "init.js"
+description = "OpenCode · DOCX, XLSX, PPTX, PDF, TXT"
+capabilities = ["process","microphone","server-rpc"]
+
+[[stores]]
+name = "language"
+scope = "global"
+
+[[stores]]
+name = "auto-selection"
+scope = "global"
+
+[[stores]]
+name = "region-format"
+scope = "global"
